@@ -53,6 +53,6 @@ CAC, LTV, 런웨이에 기반한 의사결정 프레임워크.
 - **철수 타이밍**: 8~12주의 집중 노력 후 시그널 없음 = 다음 후보로 이동
 
 ## 관련 Gingiris 스킬
-- 전체 버전: https://clawhub.ai/skill/gingiris-b2b-growth
-- 모든 스킬: https://clawhub.ai/user/gingiris
+- 전체 버전: https://clawhub.ai/gingiris-1031/skills/gingiris-b2b-growth
+- 모든 스킬: https://clawhub.ai/gingiris-1031
 - 팔로우: [@WeiYipei on X](https://x.com/WeiYipei)

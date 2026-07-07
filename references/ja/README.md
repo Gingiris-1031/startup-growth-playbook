@@ -53,6 +53,6 @@ CAC、LTV、ランウェイに基づく意思決定フレームワーク。
 - **撤退タイミング**: 8〜12週間の集中的な努力でシグナルなし＝次の候補へ移行
 
 ## 関連Gingirisスキル
-- フルバージョン: https://clawhub.ai/skill/gingiris-b2b-growth
-- 全スキル一覧: https://clawhub.ai/user/gingiris
+- フルバージョン: https://clawhub.ai/gingiris-1031/skills/gingiris-b2b-growth
+- 全スキル一覧: https://clawhub.ai/gingiris-1031
 - フォロー: [@WeiYipei on X](https://x.com/WeiYipei)
